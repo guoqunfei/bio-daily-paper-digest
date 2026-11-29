@@ -1,0 +1,24 @@
+[
+  {
+    "source": "arXiv",
+    "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+    "authors": "Paul Vilars, Vincent Quoc-Huy Trinh, Maria Vakalopoulou et al.",
+    "abstract": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embeddings into sparse features, which we clus",
+    "published": "2026-11-25",
+    "url": "https://arxiv.org/pdf/2611.34930v1",
+    "doi": "",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: benchmark; 目标物种: ant"
+  },
+  {
+    "source": "bioRxiv",
+    "title": "Variation of anti-oomycete activity in Pseudomonas spp.: phenotypic characterization and comparative genomics",
+    "authors": "Saric, E., Miljanovic, A., Struski, P. et al.",
+    "abstract": "Pathogenic aquatic oomycetes Aphanomyces astaci and Saprolegnia parasitica represent a major threat to biodiversity and aquaculture production, but their interactions with host-associated microbes remain poorly understood. From a collection of bacterial isolates (n = 328) obtained from fish and crayfish hosts, we focused on Pseudomonas spp. (n = 66) and confirmed their previously reported strong inhibitory potential against A. astaci and S. parasitica. However, our results also revealed substant",
+    "published": "2026-11-22",
+    "url": "https://doi.org/10.64898/2026.04.24.720349",
+    "doi": "10.64898/2026.04.24.720349",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: comparative genomics; 目标物种: ant"
+  }
+]

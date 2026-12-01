@@ -1,0 +1,24 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "Genome architecture and duplication-associated functional diversification in the carnivorous plant Sarracenia purpurea",
+    "authors": "Albert, V. A.",
+    "abstract": "The repeated evolution of complex traits raises the question of how genomes generate ecological novelty while preserving developmental organization. We present a chromosome-scale genome assembly and annotation for the carnivorous purple pitcher plant, Sarracenia purpurea, and investigate how two contrasting modes of gene duplication have shaped its genome and functional repertoire: ancient polyploidy, which leaves duplicated genes in conserved chromosomal regions (syntenic duplicates), and local",
+    "published": "2026-11-24",
+    "url": "https://doi.org/10.64898/2026.11.14.766640",
+    "doi": "10.64898/2026.11.14.766640",
+    "relevance_score": 7.3,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly; 目标物种: ant"
+  },
+  {
+    "source": "PubMed",
+    "title": "Ticking in Space and Time: Chromatin Dynamics, 3D Genome Organization, and Biomolecular Condensates in the Plant Circadian Clock.",
+    "authors": "Zhang Y, Guo L, Ahmed HO et al.",
+    "abstract": "",
+    "published": "2026 Dec 1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117173/",
+    "doi": "pii: pcag167. doi: 10.1093/pcp/pcag167",
+    "relevance_score": 4.3,
+    "relevance_reason": "白名单关键词: 3d genome; 目标物种: ant"
+  }
+]

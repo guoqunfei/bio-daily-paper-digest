@@ -1,0 +1,24 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "Chromosome-level genome assembly of the hydrozoan jellyfish Cladonema pacificum",
+    "authors": "Ui, J., Yamaguchi, K., Nakatani, H. et al.",
+    "abstract": "The hydrozoan jellyfish Cladonema pacificum, which possesses experimentally tractable polyp and medusa stages, is an emerging cnidarian model for studies of regeneration, development, physiology, and behavior. Although experimental techniques have been established for this species, the lack of a chromosome-level reference genome has limited genome-wide and comparative analyses. Here, we present the first chromosome-level genome assembly of C. pacificum generated using HiFi long-read sequencing a",
+    "published": "2026-11-29",
+    "url": "https://doi.org/10.64898/2026.11.26.769559",
+    "doi": "10.64898/2026.11.26.769559",
+    "relevance_score": 6.9,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly, long-read sequencing, chromosome-level"
+  },
+  {
+    "source": "PubMed",
+    "title": "Fumonisin B1 Triggers Porcine Pulmonary Edema via Programmed Necrosis Dependent on Mitochondrial Ca(2+) Overload.",
+    "authors": "Ma L, Li Z, Zheng X et al.",
+    "abstract": "",
+    "published": "2026 Dec 5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143237/",
+    "doi": "doi: 10.1016/j.cbi.2026.112449",
+    "relevance_score": 4.3,
+    "relevance_reason": "白名单关键词: porcine; 目标物种: porcine"
+  }
+]

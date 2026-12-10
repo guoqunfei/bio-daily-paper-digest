@@ -1,0 +1,35 @@
+[
+  {
+    "source": "PubMed",
+    "title": "Chromosome-scale genome assembly of Cycas revoluta provides a genomic foundation for studying cycad evolution and diversification.",
+    "authors": "Sato MP, Aoyagi YB, Yoshitake K et al.",
+    "abstract": "",
+    "published": "2026 Dec 1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162443/",
+    "doi": "pii: dsag023. doi: 10.1093/dnares/dsag023",
+    "relevance_score": 5.8,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly"
+  },
+  {
+    "source": "PubMed",
+    "title": "Characterizing Mitochondrial Copy Number Variation and PCR Amplification Bias as Sources of Quantitative Constraints in DNA Metabarcoding.",
+    "authors": "Wolany L, Klinkenborg K, Leese F et al.",
+    "abstract": "",
+    "published": "2026 Dec",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162312/",
+    "doi": "pii: e70698. doi: 10.1111/mec.70698",
+    "relevance_score": 4.3,
+    "relevance_reason": "白名单关键词: copy number variation; 目标物种: ant"
+  },
+  {
+    "source": "PubMed",
+    "title": "Structural variants contribute substantially to complex trait heritability.",
+    "authors": "Nguyen DT, Shadrin AA, Parker N et al.",
+    "abstract": "",
+    "published": "2026 Sep 2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161901/",
+    "doi": "pii: 392. doi: 10.1186/s13059-026-04248-y",
+    "relevance_score": 4.3,
+    "relevance_reason": "白名单关键词: structural variant; 目标物种: ant"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "WITHDRAWN: Svirlpool: Multi-sample structural variant calling for Oxford Nanopore sequencing data using local read consensus assembly",
+    "authors": "May, V., Hartmann, T., Beule, D. et al.",
+    "abstract": "The authors have withdrawn this manuscript to revise the benchmarking methodology, as one of the evaluated structural variant callers was applied to an unsupported sequencing platform. Therefore, the authors do not wish this work to be cited as reference for the project. If you have any questions, please contact the corresponding author.",
+    "published": "2026-12-04",
+    "url": "https://doi.org/10.1101/2025.11.03.686231",
+    "doi": "10.1101/2025.11.03.686231",
+    "relevance_score": 6.0,
+    "relevance_reason": "白名单关键词: oxford nanopore, nanopore, structural variant; 目标物种: ant",
+    "location_bonus": 0.5
+  }
+]

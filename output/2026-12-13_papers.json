@@ -1,0 +1,13 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "CAcnesDB: A database of Cutibacterium acnes with Integrated Functional Insights derived from Multi-modal Genome Annotation",
+    "authors": "Pandia, B., Regati, D., Rathod, N. et al.",
+    "abstract": "Cutibacterium acnes is a predominant member of the human skin microbiome, generally as a beneficial or a benign inhabitant, which under specific conditions transforms into a pathogen, causing acne and associated inflammatory responses. While there is a wealth of data on the microbiology and genomics of the microbe, there is a lack of comprehensive annotation of the proteins coded by the genome, slowing progress in understanding its unique metabolic versatility and survival in host hypoxic sebace",
+    "published": "2026-12-06",
+    "url": "https://doi.org/10.1101/2025.11.20.689451",
+    "doi": "10.1101/2025.11.20.689451",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: genome annotation; 目标物种: ant"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "A chromosome-level genome assembly and annotation of the swan mussel Anodonta cygnea (Bivalvia: Unionidae)",
+    "authors": "Lord, A., Giulio, M. R., Conrads, J. et al.",
+    "abstract": "Freshwater mussels (order Unionida) are long-lived ecosystem engineers with distinctive reproductive biology, but they are declining worldwide. Their reproductive modes range from separate sexes to hermaphroditism, and many species have doubly uniparental inheritance of mitochondria, a system found only in bivalves that is thought to be linked to sex determination. Here, we present a chromosome-scale genome assembly of the swan mussel, Anodonta cygnea (Linnaeus, 1758), a widespread European spec",
+    "published": "2026-12-11",
+    "url": "https://doi.org/10.64898/2026.12.08.772208",
+    "doi": "10.64898/2026.12.08.772208",
+    "relevance_score": 6.6,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly, chromosome-level"
+  },
+  {
+    "source": "arXiv",
+    "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang et al.",
+    "abstract": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two",
+    "published": "2026-12-17",
+    "url": "https://arxiv.org/pdf/2612.29442v1",
+    "doi": "",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: benchmark; 目标物种: ant"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays",
+    "authors": "Jarvis, E., Price, C., Smith, C. A. et al.",
+    "abstract": "We describe a programmable workflow for rapid generation and preliminary evaluation of CRISPR-crRNA detection assays. Based on measured durations of individual workflow components, the sequence-to-detection process is projected to be achievable within approximately one week. The pipeline integrates a target agnostic guide design tool (CasCADE), benchtop synthesis of long RNAs from which crRNAs are excised, and a bead based capture chemistry (ICECAP-Q) that quantifies bound nucleic acid with a fl",
+    "published": "2026-12-13",
+    "url": "https://doi.org/10.64898/2026.12.11.773358",
+    "doi": "10.64898/2026.12.11.773358",
+    "relevance_score": 5.1,
+    "relevance_reason": "白名单关键词: pipeline, workflow; 目标物种: ant"
+  },
+  {
+    "source": "arXiv",
+    "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang et al.",
+    "abstract": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. Two",
+    "published": "2026-12-17",
+    "url": "https://arxiv.org/pdf/2612.29442v1",
+    "doi": "",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: benchmark; 目标物种: ant"
+  }
+]

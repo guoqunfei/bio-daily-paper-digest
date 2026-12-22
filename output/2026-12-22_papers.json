@@ -1,0 +1,13 @@
+[
+  {
+    "source": "arXiv",
+    "title": "When can we trust the TPSC+DMFT approach? Benchmarks and internal consistency checks for the two-dimensional Hubbard model",
+    "authors": "Xaver Landerl, Michael Stadtmann, Michael Meixner et al.",
+    "abstract": "We investigate the role of non-local electronic correlations in two-dimensional Hubbard models by combining two complementary many-body approaches: the two-particle self-consistent (TPSC) method and dynamical mean-field theory (DMFT). To this end, we implement TPSC+DMFT using the highly efficient discrete Lehmann frequency representation. We benchmark this approach by comparing to cellular dynamical mean-field (CDMFT) results, for which we employ both continuous-time quantum Monte Carlo and tens",
+    "published": "2026-12-21",
+    "url": "https://arxiv.org/pdf/2612.34798v1",
+    "doi": "",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: benchmark; 目标物种: ant"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "kRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
+    "authors": "Hera, M. R., Navid, W. A. A., Udoy, F. A. et al.",
+    "abstract": "Designing specific guide RNAs for CRISPR/Cas9 typically relies on reference genomes, which limits the applicability in non-model organisms and fails to account for individual-specific genomic variations. To address this, we present a reference-free method for single-guide RNA (sgRNA) design that operates directly on raw sequencing reads, implemented in a tool called kRISP-meR. Instead of relying on whole genome assembly, kRISP-meR models the k-mer frequency spectrum of the sequencing data using ",
+    "published": "2026-12-18",
+    "url": "https://doi.org/10.1101/869115",
+    "doi": "10.1101/869115",
+    "relevance_score": 5.3,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
+    "authors": "Hinsinger, D. D., Berard, A., Le Clainche, I. et al.",
+    "abstract": "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe. We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a contig N50 of 71.7 Mb. The assembly contains 94.8% of the expected single-copy orthologs and has a consensus quality value of 69.4. We also assembled the plastid genome (122,539 bp) and part of the mitochondrial genome (4.9 Mb ",
+    "published": "2026-12-20",
+    "url": "https://doi.org/10.64898/2026.12.15.770732",
+    "doi": "10.64898/2026.12.15.770732",
+    "relevance_score": 7.1,
+    "relevance_reason": "高优先级关键词: genome assembly; 白名单关键词: genome assembly, pacbio",
+    "location_bonus": 0.5
+  }
+]

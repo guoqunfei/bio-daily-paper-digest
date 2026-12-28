@@ -1,0 +1,13 @@
+[
+  {
+    "source": "bioRxiv",
+    "title": "Current practices and barriers in metadata reporting for video tracking assays",
+    "authors": "Bredemeyer, S., Nagathihalli Kantharaju, M., Ezquerra-Romano, I. et al.",
+    "abstract": "Video tracking assays (VTAs) are widely used to quantify movement and behavior across ecotoxicology, neuroscience, and behavioral biology. Yet the metadata needed to interpret and reuse their results are often incompletely reported. We assessed current practices through a community survey, capturing which metadata researchers consider essential, and a structured review of 92 published studies describing how metadata are reported in practice. Respondents rated tracking software, frame rate and vi",
+    "published": "2026-12-21",
+    "url": "https://doi.org/10.64898/2026.12.14.773220",
+    "doi": "10.64898/2026.12.14.773220",
+    "relevance_score": 4.8,
+    "relevance_reason": "白名单关键词: tad; 目标物种: ant"
+  }
+]
